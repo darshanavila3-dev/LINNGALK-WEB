@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINNGALK • Cabina Cosmetológica</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">LINNGALK</div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="agendar.html">Agendar</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Tu belleza es <br>nuestro <span class="highlight">futuro</span></h1>
+            <p class="hero-description">
+                Cabina cosmetológica premium con tratamientos de vanguardia y productos de lujo.
+            </p>
+            <button class="cta-button" onclick="document.getElementById('agendar').scrollIntoView({behavior: 'smooth'})">
+                Agendar cita ahora →
+            </button>
+        </div>
+
+        <div class="hero-bag">
+            <img src="Cosme.jpeg" alt="Tratamiento facial">
+        </div>
+    </section>
+
+        <!-- NUESTROS SERVICIOS -->
+    <section id="servicios" class="section">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <div class="services">
+            <div class="service-item">
+                <div class="service-icon">👤</div>
+                <h3>Facial Personalizado</h3>
+                <p>Evaluación de tu tipo de piel + tratamiento a medida.</p>
+                <strong>60 min — $1,800 MXN</strong>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">✨</div>
+                <h3>Limpieza Profunda</h3>
+                <p>Extracción + hidratación intensiva.</p>
+                <strong>75 min — $2,200 MXN</strong>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">💧</div>
+                <h3>Hidratación Profunda</h3>
+                <p>Máscara y suero con ácido hialurónico.</p>
+                <strong>60 min — $1,650 MXN</strong>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">🌟</div>
+                <h3>Anti Acné</h3>
+                <p>Tratamiento especializado para piel acneica.</p>
+                <strong>70 min — $2,000 MXN</strong>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">🍃</div>
+                <h3>Despigmentante</h3>
+                <p>Reduce manchas y unifica el tono de la piel.</p>
+                <strong>60 min — $1,950 MXN</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section id="agendar" class="section schedule">
+        <h2 class="section-title">Agenda tu cita</h2>
+        <p class="schedule-subtitle">Fechas disponibles esta semana</p>
+        
+        <div class="schedule-container">
+            <div class="schedule-card">
+                <h4>Jueves 22 Mayo</h4>
+                <p>10:00 - 12:30 • 15:00 - 17:30</p>
+                <button class="select-btn">Seleccionar horario</button>
+            </div>
+            <div class="schedule-card">
+                <h4>Viernes 23 Mayo</h4>
+                <p>09:30 - 11:00 • 14:00 - 16:30</p>
+                <button class="select-btn">Seleccionar horario</button>
+            </div>
+            <div class="schedule-card">
+                <h4>Sábado 24 Mayo</h4>
+                <p>10:00 - 13:00 • 16:00</p>
+                <button class="select-btn">Seleccionar horario</button>
+            </div>
+        </div>
+        
+        <button onclick="alert('¡Redirigiendo a WhatsApp o calendario!')" class="all-dates-btn">
+            Ver todas las fechas disponibles →
+        </button>
+    </section>
+
+    <!-- TRATAMIENTOS DESTACADOS -->
+    <section id="destacados" class="section pink-section">
+        <h2 class="section-title">Tratamientos Destacados</h2>
+        <div class="new-arrivals">
+            <div class="product-card">
+                <img src="FacialPersonalizado.JPEG" alt="Facial Personalizado">
+                <div class="card-content">
+                    <span class="eco-badge">Facial Personalizado</span>
+                    <p>Tratamiento a medida según tu tipo de piel</p>
+                    <strong>$1,800 MXN</strong>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="LimpiezaProfunda.jpeg" alt="Limpieza Profunda">
+                <div class="card-content">
+                    <span class="eco-badge">Limpieza Profunda</span>
+                    <p>Remueve impurezas y prepara la piel</p>
+                    <strong>$2,200 MXN</strong>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="Hydraglow.jpeg" alt="Hydraglow">
+                <div class="card-content">
+                    <span class="eco-badge">Hidratación Profunda</span>
+                    <p>Ilumina y llena de luminosidad la piel</p>
+                    <strong>$1,650 MXN</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="logo">LINNGALK</div>
+            <p>Cabina Cosmetológica • Puebla, Puebla</p>
+            <p>(951) 943 3740</p>
+            <p>Instagram: LINNGALK</p>
+            <p>Facebook: LINNGALK</p>
+            <p>&copy; 2026 LINNGALK. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
